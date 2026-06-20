@@ -5,10 +5,10 @@
 - View books
 - Update books
 - Delete books
-- SQLite database integration
+- SQL database integration
 
 ## Technologies
-Python, SQLite, Git, GitHub
+Python, SQL, Git, GitHub
 
 ## Run
 python app.py
